@@ -120,7 +120,7 @@ const Hero = () => {
               See My Work
             </a>
             <a
-              href="/resume.pdf"
+              href="/image/Mayur_Mahajan_General_Resume.pdf"
               style={{
                 fontFamily: "'DM Sans', sans-serif",
                 fontSize: '13px',
